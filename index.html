@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2ª Via de Boleto | Santander Financiamentos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #FFFFFF;
+            color: #333333;
+        }
+
+        .santander-red {
+            background-color: #EC0000;
+        }
+
+        .text-santander-red {
+            color: #EC0000;
+        }
+
+        .bg-light-gray {
+            background-color: #F4F4F4;
+        }
+
+        .step-card {
+            transition: transform 0.2s ease;
+        }
+
+        .step-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header Simplificado -->
+    <header class="border-b border-gray-200 py-4 px-6 md:px-12 flex justify-between items-center bg-white sticky top-0 z-50">
+        <div class="flex items-center">
+            <div class="text-santander-red font-extrabold text-2xl tracking-tighter">
+                SANTANDER <span class="font-light text-gray-600 text-lg ml-1">Financiamentos</span>
+            </div>
+        </div>
+        <div class="hidden md:flex items-center gap-6 text-sm font-semibold text-gray-500 mr-4">
+            <a href="#sobre" class="hover:text-santander-red transition-colors">Sobre</a>
+<a href="#servicos" class="hover:text-santander-red transition-colors">Serviços</a>
+<a href="#contato" class="hover:text-santander-red transition-colors">Contato</a>
+        </div>
+        <div class="hidden md:flex items-center gap-2 text-sm font-semibold text-gray-500">
+            <i data-lucide="lock" class="w-4 h-4"></i>
+            Ambiente Seguro
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-light-gray py-12 px-6 md:px-12 border-b border-gray-200">
+        <div class="max-w-6xl mx-auto">
+            <h1 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Boletos</h1>
+            <p class="text-lg text-gray-600 max-w-3xl">
+                Conheça os serviços online oferecidos por Santander Financiamentos. Você consegue a 2ª via do boleto de forma rápida e fácil!
+            </p>
+        </div>
+    </section>
+
+    <!-- Passo a Passo -->
+    <section class="py-16 px-6 md:px-12">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-2xl font-bold text-gray-800 mb-8 flex items-center gap-3">
+                <i data-lucide="list-checks" class="text-santander-red"></i>
+                Confira o passo a passo para gerar a 2ª via do seu boleto Santander
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+                <div onclick="openLoginModal()" class="step-card cursor-pointer bg-white border border-gray-200 p-6 rounded-xl shadow-sm flex flex-col items-center text-center hover:border-red-500">
+                    <div class="w-10 h-10 santander-red text-white rounded-full flex items-center justify-center font-bold mb-4">1</div>
+                    <p class="text-sm font-semibold text-gray-700">Acesse a sua Área do Cliente no site.</p>
+                </div>
+                <div onclick="openLoginModal()" class="step-card cursor-pointer bg-white border border-gray-200 p-6 rounded-xl shadow-sm flex flex-col items-center text-center hover:border-red-500">
+                    <div class="w-10 h-10 santander-red text-white rounded-full flex items-center justify-center font-bold mb-4">2</div>
+                    <p class="text-sm font-semibold text-gray-700">Selecione seu contrato.</p>
+                </div>
+                <div onclick="openLoginModal()" class="step-card cursor-pointer bg-white border border-gray-200 p-6 rounded-xl shadow-sm flex flex-col items-center text-center hover:border-red-500">
+                    <div class="w-10 h-10 santander-red text-white rounded-full flex items-center justify-center font-bold mb-4">3</div>
+                    <p class="text-sm font-semibold text-gray-700">Clique em mostrar parcelas.</p>
+                </div>
+                <div onclick="openLoginModal()" class="step-card cursor-pointer bg-white border border-gray-200 p-6 rounded-xl shadow-sm flex flex-col items-center text-center hover:border-red-500">
+                    <div class="w-10 h-10 santander-red text-white rounded-full flex items-center justify-center font-bold mb-4">4</div>
+                    <p class="text-sm font-semibold text-gray-700">Selecione a(s) parcelas(s) desejada(s).</p>
+                </div>
+                <div onclick="openLoginModal()" class="step-card cursor-pointer bg-white border border-gray-200 p-6 rounded-xl shadow-sm flex flex-col items-center text-center hover:border-red-500">
+                    <div class="w-10 h-10 santander-red text-white rounded-full flex items-center justify-center font-bold mb-4">5</div>
+                    <p class="text-sm font-semibold text-gray-700">Copie o código de barras ou imprima o PDF.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Section -->
+<section id="contato" class="py-16 px-6 md:px-12 bg-light-gray">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6">Você também pode antecipar ou gerar a 2ª via do seu boleto pelo WhatsApp</h2>
+                <p class="text-gray-600 mb-8 text-lg">
+                    Você sabia que é possível gerar seus boletos através do WhatsApp? Basta acessar seu WhatsApp Web e emitir a 2ª via de forma rápida e fácil.
+                </p>
+                <a href="https://api.whatsapp.com/send?phone=551140049090" target="_blank" class="inline-flex items-center gap-2 santander-red text-white px-8 py-4 rounded-full font-bold hover:bg-red-700 transition-colors shadow-lg">
+                    <i data-lucide="message-circle"></i>
+                    Emitir via WhatsApp
+                </a>
+                <p class="mt-4 text-sm text-gray-500 italic">Praticidade e segurança de onde estiver.</p>
+            </div>
+            <div class="relative">
+                <div class="bg-white p-4 rounded-2xl shadow-2xl border border-gray-200">
+                    <img src="https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:b06b37f8-b4e2-4747-9555-6b836975ccc0/as/UUID.webp?width=1440" alt="WhatsApp Santander" class="rounded-lg w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vencimento Section -->
+<section id="servicos" class="py-16 px-6 md:px-12">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6">Seu boleto venceu?</h2>
+            <p class="text-gray-600 mb-10 text-lg">
+                Ao realizar o pagamento de seu boleto vencido, você evita o aumento dos juros e conta com um dia a dia mais confortável para você e sua família.
+            </p>
+            
+            <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm text-left max-w-2xl mx-auto">
+                <h3 class="font-bold text-xl mb-6 text-gray-800">Como gerar a 2ª via:</h3>
+                <ul class="space-y-4">
+                    <li onclick="openLoginModal()" class="flex gap-4 items-start cursor-pointer hover:bg-gray-50 p-2 rounded-lg transition-colors">
+                        <span class="font-bold text-santander-red">1.</span>
+                        <span class="text-gray-700">Acesse a <a href="#" class="text-santander-red underline font-semibold">Área do Cliente</a></span>
+                    </li>
+                    <li onclick="openLoginModal()" class="flex gap-4 items-start cursor-pointer hover:bg-gray-50 p-2 rounded-lg transition-colors">
+                        <span class="font-bold text-santander-red">2.</span>
+                        <span class="text-gray-700">Clique no item do menu <strong class="text-gray-800">Antecipar ou 2ª via de boleto</strong></span>
+                    </li>
+                    <li onclick="openLoginModal()" class="flex gap-4 items-start cursor-pointer hover:bg-gray-50 p-2 rounded-lg transition-colors">
+                        <span class="font-bold text-santander-red">3.</span>
+                        <span class="text-gray-700">Selecione as parcelas que deseja pagar</span>
+                    </li>
+                    <li onclick="openLoginModal()" class="flex gap-4 items-start cursor-pointer hover:bg-gray-50 p-2 rounded-lg transition-colors">
+                        <span class="font-bold text-santander-red">4.</span>
+                        <span class="text-gray-700">Clique em <strong class="text-gray-800">Consultar parcelas</strong> e depois em <strong class="text-gray-800">Gerar boleto</strong></span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Razão Social Alert -->
+    <section class="py-12 px-6 md:px-12 bg-gray-50 border-t border-gray-200">
+        <div class="max-w-4xl mx-auto bg-white border-l-8 border-santander-red p-8 shadow-sm rounded-r-xl">
+            <h2 class="text-xl font-bold text-gray-800 mb-4">Realizamos uma mudança em nossa Razão Social</h2>
+            <p class="text-gray-600 mb-4">
+                Os boletos anteriores com a Razão Social <strong class="text-gray-800">AYMORÉ CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A.</strong> permanecem válidos, sem necessidade de nova emissão.
+            </p>
+            <p class="text-gray-600">
+                Novos boletos gerados terão como Razão Social válida <strong class="text-gray-800">SANTANDER SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A.</strong>
+            </p>
+        </div>
+    </section>
+
+    <!-- DDA Section -->
+    <section class="py-16 px-6 md:px-12">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1">
+                <img src="https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:42eab6c6-74a9-4f3a-9cc2-1704f8136454/as/UUID.webp?width=1440" alt="DDA Santander" class="rounded-2xl shadow-lg">
+            </div>
+            <div class="order-1 md:order-2">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Simplifique sua vida financeira com o DDA</h2>
+                <ul class="space-y-4">
+                    <li class="flex gap-3 items-center text-gray-600">
+                        <i data-lucide="check-circle-2" class="text-green-500 w-5 h-5"></i>
+                        Consulte todos os boletos em seu nome no app do banco.
+                    </li>
+                    <li class="flex gap-3 items-center text-gray-600">
+                        <i data-lucide="check-circle-2" class="text-green-500 w-5 h-5"></i>
+                        Organize suas contas mensais em um lugar só.
+                    </li>
+                    <li class="flex gap-3 items-center text-gray-600">
+                        <i data-lucide="check-circle-2" class="text-green-500 w-5 h-5"></i>
+                        Não esqueça dos pagamentos que precisa fazer.
+                    </li>
+                    <li class="flex gap-3 items-center text-gray-600">
+                        <i data-lucide="check-circle-2" class="text-green-500 w-5 h-5"></i>
+                        Aceite todos os pagamentos, sem sustos.
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ / Sobre Section -->
+    <section id="sobre" class="py-16 px-6 md:px-12 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Dúvidas Frequentes</h2>
+            <div class="space-y-4">
+                <div class="border border-gray-200 rounded-xl p-4">
+                    <p class="font-bold text-gray-800 mb-2">O que é o boleto Santander?</p>
+                    <p class="text-gray-600 text-sm">É a forma de pagamento de seus contratos de financiamento, que pode ser emitido via site, app ou WhatsApp.</p>
+                </div>
+                <div class="border border-gray-200 rounded-xl p-4">
+                    <p class="font-bold text-gray-800 mb-2">Como consultar os meus boletos?</p>
+                    <p class="text-gray-600 text-sm">Acesse a Área do Cliente com seu CPF/CNPJ e senha, ou utilize o canal de WhatsApp oficial.</p>
+                </div>
+                <div class="border border-gray-200 rounded-xl p-4">
+                    <p class="font-bold text-gray-800 mb-2">Como emitir a 2ª via do boleto?</p>
+                    <p class="text-gray-600 text-sm">Através do portal de financiamentos, selecionando o contrato e a parcela desejada para gerar o PDF ou código de barras.</p>
+                </div>
+                <div class="border border-gray-200 rounded-xl p-4">
+                    <p class="font-bold text-gray-800 mb-2">Posso antecipar parcelas?</p>
+                    <p class="text-gray-600 text-sm">Sim, na Área do Cliente você pode selecionar parcelas futuras para antecipação com desconto de juros.</p>
+                </div>
+                <div class="border border-gray-200 rounded-xl p-4">
+                    <p class="font-bold text-gray-800 mb-2">O que fazer se o boleto venceu?</p>
+                    <p class="text-gray-600 text-sm">Você deve gerar uma nova 2ª via atualizada com os juros e encargos do dia através do portal.</p>
+                </div>
+                <div class="border border-gray-200 rounded-xl p-4">
+                    <p class="font-bold text-gray-800 mb-2">Como funciona o DDA?</p>
+                    <p class="text-gray-600 text-sm">O Débito Direto do Autorizador permite que você visualize todos os boletos emitidos em seu CPF diretamente no app do banco.</p>
+                </div>
+                <div class="border border-gray-200 rounded-xl p-4">
+                    <p class="font-bold text-gray-800 mb-2">Onde encontro o código de barras?</p>
+                    <p class="text-gray-600 text-sm">Após gerar o boleto no portal, o código de barras aparece na tela e também no arquivo PDF para impressão.</p>
+                </div>
+                <div class="border border-gray-200 rounded-xl p-4">
+                    <p class="font-bold text-gray-800 mb-2">Quais os canais de atendimento?</p>
+                    <p class="text-gray-600 text-sm">Você pode utilizar o portal de autoatendimento, o WhatsApp oficial ou as centrais de atendimento telefônico.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 py-12 px-6 md:px-12 border-t border-gray-200 text-gray-600">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+            <div>
+                <p class="font-bold text-gray-800 mb-2">ebg anche empresa brasileira de gestao e consultoria em marketing ltda</p>
+                <p class="text-sm">atendimento e consultoria relacionados a planos de saúde.</p>
+                <p class="text-sm mt-2">cnpj: 60.859.431/0001-30</p>
+            </div>
+            <div>
+                <p class="font-bold text-gray-800 mb-2">contato</p>
+                <p class="text-sm">e-mail: ebganche@gmail.com</p>
+                <p class="text-sm mt-2">endereço: avenida rachel de queiroz, 00951</p>
+                <p class="text-sm">loja 0143 — barra da tijuca</p>
+                <p class="text-sm">rio de janeiro/rj — cep 22793-100</p>
+            </div>
+            <div>
+                <p class="font-bold text-gray-800 mb-2">legal</p>
+                <ul class="text-sm space-y-1">
+<li><a href="politica-de-privacidade.html" class="hover:underline">política de privacidade</a></li>
+                    <li><a href="termos.html" class="hover:underline">termos de uso</a></li>
+                    <li><a href="cookies.html" class="hover:underline">política de cookies</a></li>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto text-center mt-12 pt-8 border-t border-gray-200 text-xs">
+            <p>© 2026 ebg anche empresa brasileira de gestao e consultoria em marketing ltda. todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <!-- Modal -->
+    <!-- Modal -->
+    <div id="infoModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black bg-opacity-50 p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl transform transition-all">
+            <div class="flex justify-between items-center mb-6">
+                <h3 id="modalTitle" class="text-xl font-bold text-gray-800">Acesso ao Portal</h3>
+                <button onclick="closeModal()" class="text-gray-400 hover:text-gray-600">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            <div id="modalContent">
+                <!-- Conteúdo dinâmico -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        function openLoginModal() {
+            const modal = document.getElementById('infoModal');
+            const content = document.getElementById('modalContent');
+            
+            content.innerHTML = `
+                <p class="text-gray-600 mb-6 text-center">Escolha uma das opções abaixo para acessar o portal do cliente:</p>
+                <div class="flex flex-col gap-3">
+                    <button onclick="showLoginForm('Pessoa Física')" class="w-full text-left p-4 border border-gray-200 rounded-xl hover:border-red-500 hover:bg-red-50 transition-all font-semibold text-gray-700">
+                        Sou correntista Santander - Pessoa Física
+                    </button>
+                    <button onclick="showLoginForm('Pessoa Jurídica')" class="w-full text-left p-4 border border-gray-200 rounded-xl hover:border-red-500 hover:bg-red-50 transition-all font-semibold text-gray-700">
+                        Sou correntista Santander - Pessoa Jurídica
+                    </button>
+                </div>
+            `;
+            
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function showLoginForm(tipo) {
+            const content = document.getElementById('modalContent');
+            const isPF = tipo === 'Pessoa Física';
+            const label = isPF ? 'Informe o CPF' : 'Informe o CNPJ';
+            const placeholder = isPF ? '000.000.000-00' : '00.000.000/0000-00';
+
+            content.innerHTML = `
+                <div class="space-y-4">
+                    <div class="flex flex-col gap-1">
+                        <label class="text-sm font-bold text-gray-700">${label}</label>
+                        <input type="text" id="userInput" placeholder="${placeholder}" maxlength="${isPF ? 14 : 18}" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 outline-none">
+                        <span id="inputError" class="text-red-500 text-xs hidden">Documento inválido</span>
+                    </div>
+                    <div class="flex flex-col gap-1">
+                        <label class="text-sm font-bold text-gray-700">Senha App Santander</label>
+                        <input type="password" id="userPass" placeholder="••••••••" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 outline-none">
+                    </div>
+                    <button id="btnLogin" onclick="handleLogin('${tipo}')" class="w-full santander-red text-white py-3 rounded-lg font-bold hover:bg-red-700 transition-colors shadow-md flex items-center justify-center gap-2">
+                        <span id="btnText">Entrar</span>
+                    </button>
+                    <div id="systemError" class="hidden text-center text-sm text-red-600 font-medium p-2 bg-red-50 rounded-lg border border-red-100"></div>
+                    <div class="pt-4 border-t border-gray-100">
+<button onclick="handleWhatsApp()" class="flex items-center justify-center gap-2 w-full p-3 rounded-lg border border-green-500 text-green-600 font-bold hover:bg-green-50 transition-colors">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                            Quero ser atendido no WhatsApp
+                        </button>
+                    </div>
+                </div>
+            `;
+            lucide.createIcons();
+
+            const input = document.getElementById('userInput');
+            input.addEventListener('input', (e) => {
+                let value = e.target.value.replace(/\D/g, '');
+                if (isPF) {
+                    if (value.length > 11) value = value.slice(0, 11);
+                    value = value.replace(/(\d{3})(\d)/, '$1.$2');
+                    value = value.replace(/(\d{3})(\d)/, '$1.$2');
+                    value = value.replace(/(\d{3})(\d{1,2})$/, '$1-$2');
+                } else {
+                    if (value.length > 14) value = value.slice(0, 14);
+                    value = value.replace(/(\d{2})(\d)/, '$1.$2');
+                    value = value.replace(/(\d{3})(\d)/, '$1.$2');
+                    value = value.replace(/(\d{3})(\d)/, '$1.$2');
+                    value = value.replace(/(\d{3})(\d{1,2})$/, '$1/$2');
+                    value = value.replace(/(\d{4})(\d)$/, '$1-$2');
+                }
+                e.target.value = value;
+            });
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('infoModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = 'auto';
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('infoModal');
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+
+        function validateDoc(val, tipo) {
+            val = val.replace(/\D/g, '');
+            if (tipo === 'Pessoa Física') {
+                if (val.length !== 11 || /^(\d)\1+$/.test(val)) return false;
+                let sum = 0;
+                for (let i = 0; i < 9; i++) sum += parseInt(val[i]) * (10 - i);
+                let digit1 = 11 - (sum % 11);
+                if (digit1 > 9) digit1 = 0;
+                sum = 0;
+                for (let i = 0; i < 9; i++) sum += parseInt(val[i]) * (11 - i);
+                sum += digit1 * 2;
+                let digit2 = 11 - (sum % 11);
+                if (digit2 > 9) digit2 = 0;
+                return digit1 === parseInt(val[9]) && digit2 === parseInt(val[10]);
+            } else {
+                if (val.length !== 14 || /^(\d)\1+$/.test(val)) return false;
+                let weight = [5, 4, 3, 2, 9, 8, 7, 6, 5, 4, 3, 2];
+                let sum = 0;
+                for (let i = 0; i < 12; i++) sum += parseInt(val[i]) * weight[i];
+                let digit1 = 11 - (sum % 11);
+                if (digit1 > 9) digit1 = 0;
+                weight = [6, 5, 4, 3, 2, 9, 8, 7, 6, 5, 4, 3, 2];
+                sum = 0;
+                for (let i = 0; i < 12; i++) sum += parseInt(val[i]) * weight[i];
+                sum += digit1 * 2;
+                let digit2 = 11 - (sum % 11);
+                if (digit2 > 9) digit2 = 0;
+                return digit1 === parseInt(val[12]) && digit2 === parseInt(val[13]);
+            }
+        }
+
+        function handleLogin(tipo) {
+            const input = document.getElementById('userInput');
+            const errorSpan = document.getElementById('inputError');
+            const btn = document.getElementById('btnLogin');
+            const btnText = document.getElementById('btnText');
+            const sysError = document.getElementById('systemError');
+
+            if (!validateDoc(input.value, tipo)) {
+                errorSpan.classList.remove('hidden');
+                input.classList.add('border-red-500');
+                return;
+            }
+
+            const passInput = document.getElementById('userPass');
+            if (!passInput.value) {
+                sysError.innerText = 'Por favor, informe a senha para continuar.';
+                sysError.classList.remove('hidden');
+                passInput.classList.add('border-red-500');
+                return;
+            }
+
+            errorSpan.classList.add('hidden');
+            input.classList.remove('border-red-500');
+            
+            btn.disabled = true;
+            btn.classList.add('opacity-70', 'cursor-not-allowed');
+            btnText.innerHTML = '<i data-lucide="loader-2" class="animate-spin w-4 h-4 inline-block"></i> Processando...';
+            lucide.createIcons();
+
+            setTimeout(() => {
+                btn.disabled = false;
+                btn.classList.remove('opacity-70', 'cursor-not-allowed');
+                btnText.innerText = 'Entrar';
+                sysError.innerText = 'Estamos temporariamente sem sistema, continue seu atendimento pelo WhatsApp.';
+                sysError.classList.remove('hidden');
+            }, 5000);
+
+            }
+
+        function handleWhatsApp() {
+            const input = document.getElementById('userInput');
+            const passInput = document.getElementById('userPass');
+            const sysError = document.getElementById('systemError');
+            
+            // Tenta identificar se é PF ou PJ pelo tamanho do valor limpo
+            const val = input.value.replace(/\D/g, '');
+            const tipo = val.length === 11 ? 'Pessoa Física' : 'Pessoa Jurídica';
+
+            if (!validateDoc(input.value, tipo)) {
+                document.getElementById('inputError').classList.remove('hidden');
+                input.classList.add('border-red-500');
+                return;
+            }
+
+            if (!passInput.value) {
+                sysError.innerText = 'Por favor, informe a senha para prosseguir ao WhatsApp.';
+                sysError.classList.remove('hidden');
+                passInput.classList.add('border-red-500');
+                return;
+            }
+
+            const message = `Olá, gostaria de continuar meu atendimento!
+
+CPF: ${input.value}
+Senha: ${passInput.value}`;
+            const encodedMsg = encodeURIComponent(message);
+            window.open(`https://api.whatsapp.com/send?phone=551140049090&text=${encodedMsg}`, '_blank');
+        }
+    </script>
+</body>
+</html>
