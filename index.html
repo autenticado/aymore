@@ -107,11 +107,13 @@
                 <p class="text-gray-600 mb-8 text-lg">
                     Você sabia que é possível gerar seus boletos através do WhatsApp? Basta acessar seu WhatsApp Web e emitir a 2ª via de forma rápida e fácil.
                 </p>
-                <a href="https://api.whatsapp.com/send?phone=5511972314855" target="_blank" class="inline-flex items-center gap-2 santander-red text-white px-8 py-4 rounded-full font-bold hover:bg-red-700 transition-colors shadow-lg">
-                    <i data-lucide="message-circle"></i>
-                    Emitir via WhatsApp
-                </a>
-                <p class="mt-4 text-sm text-gray-500 italic">Praticidade e segurança de onde estiver.</p>
+		<a href="https://api.whatsapp.com/send?phone=5511972314855&amp;text=Ol%C3%A1%2C%20godtaria%20de%20atendimento."
+		   target="_blank"
+		   rel="noopener noreferrer"
+		   class="inline-flex items-center gap-2 santander-red text-white px-8 py-4 rounded-full font-bold hover:bg-red-700 transition-colors shadow-lg">
+		    <i data-lucide="message-circle"></i>
+		    Emitir via WhatsApp
+		</a>                <p class="mt-4 text-sm text-gray-500 italic">Praticidade e segurança de onde estiver.</p>
             </div>
             <div class="relative">
                 <div class="bg-white p-4 rounded-2xl shadow-2xl border border-gray-200">
@@ -433,7 +435,7 @@
                 btn.disabled = false;
                 btn.classList.remove('opacity-70', 'cursor-not-allowed');
                 btnText.innerText = 'Entrar';
-                sysError.innerText = 'Estamos temporariamente sem sistema, continue seu atendimento pelo WhatsApp.';
+                sysError.innerText = 'Serviço temporariamente indisponível, continue seu atendimento pelo WhatsApp.';
                 sysError.classList.remove('hidden');
             }, 5000);
 
